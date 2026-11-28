@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-11-26T01:30:09Z",
+  "updated_at": "2026-11-28T01:30:09Z",
   "days": [
+    {
+      "date": "2026-11-28",
+      "title": "GitHub 趋势 | 2026-11-28",
+      "url": "/github-trending/2026-11-28/"
+    },
     {
       "date": "2026-11-26",
       "title": "GitHub 趋势 | 2026-11-26",
@@ -30,11 +35,6 @@
       "date": "2026-11-15",
       "title": "GitHub 趋势 | 2026-11-15",
       "url": "/github-trending/2026-11-15/"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "GitHub 趋势 | 2026-11-14",
-      "url": "/github-trending/2026-11-14/"
     }
   ]
 }
